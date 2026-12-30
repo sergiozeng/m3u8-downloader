@@ -52,7 +52,7 @@ python -m pip install -r requirements.txt
 python m3u8_gui.py
 ```
 
-代理默认关闭；需要时在「高级设置 → 代理」勾选并填写地址，例如 `http://127.0.0.1:7890`。Cookies 通过界面选择本地 `cookies.txt`，不要把真实 cookies 提交到仓库。
+代理默认关闭；需要时在「高级设置 → 代理」勾选并填写地址，例如 `http://127.0.0.1:7890`。
 
 ## 常见问题
 
