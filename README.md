@@ -17,6 +17,7 @@ Windows 下的图形化 M3U8 / HLS 下载工具，基于 `yt-dlp` 与 `PyQt5`。
 ├── 启动M3U8下载器.bat   # Windows 启动脚本（自动查找 Python）
 ├── m3u8_gui.py          # 主程序
 ├── requirements.txt     # Python 依赖
+├── LICENSE              # MIT 许可证
 └── .gitignore           # 忽略名单（含凭据与媒体文件）
 ```
 
@@ -66,4 +67,4 @@ python m3u8_gui.py
 
 ## 许可证
 
-未附带 LICENSE 文件，默认保留所有权利；如需开源，请在仓库根目录添加 LICENSE（如 MIT / Apache-2.0）。
+MIT，详见 [LICENSE](LICENSE)。
