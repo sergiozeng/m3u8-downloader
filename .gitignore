@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 凭据与隐私（严禁提交）
+cookies.txt
+*.cookies
+.env
+
+# 下载产物 / 媒体文件
+*.mp4
+*.mkv
+*.ts
+*.webm
+*.mov
+*.flv
+*.avi
+*.m4v
+*.part
+*.ytdl
+
+# 二进制与压缩包（大文件请放到 GitHub Release）
+*.exe
+*.zip
+*.7z
+*.rar
+
+# 编辑器与系统文件
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
